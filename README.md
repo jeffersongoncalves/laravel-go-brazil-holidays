@@ -2,6 +2,10 @@
 
 # Laravel Go Brazil Holidays
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-brazil-holidays/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-brazil-holidays/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-brazil-holidays?style=flat-square)](LICENSE.md)
+
 Brazilian national holidays and business-day math for [Laravel for Go](https://laravel.com/go).
 Go port of [jeffersongoncalves/laravel-brazil-holidays](https://github.com/jeffersongoncalves/laravel-brazil-holidays).
 
